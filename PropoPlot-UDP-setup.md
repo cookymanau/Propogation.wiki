@@ -1,0 +1,13 @@
+PropoPlot requires that you use either WSJT-X or JTDX attached to either your radio or to an internet based SDR or a RCForb radio.  Any noise source, as long as you can route it through your sound card.
+
+Your WSJT-X or JTDX must set the UDP port 
+
+WSJT-X - File \ Settings \ Reporting \ UDP Server.  Set the IP address to your local PC and the UDP Server Port Number to something like 2237 or 2238.. It doesnt matter too much.  Put a tick in the three checkboxes.  
+
+JTDX  - File \ Settings \ Reporting \ Primary UDP Server.  Set the IP address to your PC's IP address.  Set the UDP Server port number to 2237, or 2238.. and put a tick in the three checkboxes.
+
+When you start PropoPlot, choose that UDP port selected in WSJT-X/JTDX from the drop down selector or just type it into the UDP Port edit box.
+
+The UDP port is NOT remebered between sessions.  So choose a number already in the drop down.
+
+If you are using two WSJT clients at the same time...choose different UDP ports!
