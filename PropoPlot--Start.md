@@ -10,3 +10,9 @@ Read the UDP setup page if you need some help in setting up the UDP port.
 
 Your in business!
 
+Use the file save to save your data.  
+Use the Graphs to analyse / view your data.
+Use Tools to set colours, callsigns, and other paramaters.
+
+
+
