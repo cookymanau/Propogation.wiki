@@ -6,5 +6,7 @@ This requires the 32bit version.  The 32bit and 64 bit version can co-exist.  It
 
 Next - get a session going in WSJT-X or JTDX and start decoding some signals.  At that point you can start PropoPlot, select the UDP port you have already set up in JTDX/WSJT-X and press the 'Start Capture' button.
 
+Read the UDP setup page if you need some help in setting up the UDP port.
+
 Your in business!
 
