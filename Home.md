@@ -6,3 +6,7 @@ PropoPlot is a software tool to let you study how propagation is affecting how y
 
 The data varies hugely in signal strength - but a trend can be found and some simple averageing takes most of the variation out.  Some tools are provided for you to study what you are recieving and to compare and contrast different recieving events.
 
+I hope you find this useful. I have.
+
+
+VK6DW
